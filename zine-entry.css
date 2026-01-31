@@ -88,3 +88,9 @@
 .toc-active {
     @apply text-main bg-primary !important;
 }
+
+.panel {
+    box-sizing: border-box;
+    break-inside: avoid;
+    background: #fff;
+}
